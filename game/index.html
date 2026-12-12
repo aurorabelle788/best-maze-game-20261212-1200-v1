@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideglass Cartographer — a maze of flooded glasshouses</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #04141c; height: 100%; overflow: hidden; }
+  #stage { display: flex; align-items: center; justify-content: center; height: 100vh; background: radial-gradient(120% 120% at 50% 0%, #0a2e3d 0%, #04141c 70%); }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; display: block; box-shadow: 0 18px 60px rgba(0,0,0,.65); cursor: crosshair; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game-canvas" width="1280" height="720"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
